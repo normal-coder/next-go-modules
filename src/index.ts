@@ -1,5 +1,11 @@
 // API Routes
 export * from '@/api-route'
+// CLI
+export * from '@/cli'
+
+// Utilities
+export * from '@/compose'
+
 export * from '@/core'
 
 // Middleware
