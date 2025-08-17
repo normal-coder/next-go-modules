@@ -1,18 +1,20 @@
 // API Routes
-export * from '@/api-route'
+export * from './api-route'
+
 // CLI
-export * from '@/cli'
+export * from './cli'
 
 // Utilities
-export * from '@/compose'
+export * from './compose'
 
-export * from '@/core'
+// Core
+export * from './core'
 
 // Middleware
-export * from '@/middleware'
+export * from './middleware'
 
 // Default export middleware creation function
-export { createGoModulesMiddleware } from '@/middleware'
+export { createGoModulesMiddleware } from './middleware'
 
 // Core types and functions
-export * from '@/types'
+export * from './types'
