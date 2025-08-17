@@ -1,0 +1,25 @@
+{
+  "name": "next-go-modules",
+  "version": "1.0.0",
+  "description": "Next.js middleware for Go module hosting with dynamic routing and alias support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [],
+  "author": "诺墨<normal@normalcoder.com>",
+  "license": "MIT",
+  "packageManager": "pnpm@10.14.0",
+    "peerDependencies": {
+    "next": ">=13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
