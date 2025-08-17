@@ -3,19 +3,38 @@
   "version": "1.0.0",
   "packageManager": "pnpm@10.14.0",
   "description": "Next.js middleware for Go module hosting with dynamic routing and alias support",
-  "author": "诺墨<normal@normalcoder.com>",
+  "author": "诺墨 <normal@normalcoder.com> (https://normalcoder.com)",
   "license": "MIT",
-  "keywords": [],
+  "homepage": "https://gitee.com/normalcoder/next-go-modules#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/normalcoder/next-go-modules"
+  },
+  "bugs": {
+    "url": "https://gitee.com/normalcoder/next-go-modules/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "middleware",
+    "go-modules",
+    "go-get",
+    "vercel",
+    "typescript"
+  ],
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
     "lint": "eslint",
-    "lint:fix": "eslint --fix"
+    "lint:fix": "eslint --fix",
+    "prepare": "husky"
   },
   "peerDependencies": {
     "next": ">=13.0.0"
@@ -24,6 +43,13 @@
     "@antfu/eslint-config": "^5.2.1",
     "@types/node": "^20.0.0",
     "eslint": "^9.33.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.5",
     "typescript": "^5.0.0"
+  },
+  "lint-staged": {
+    "*.{ts,js}": [
+      "eslint --fix"
+    ]
   }
 }
