@@ -1,7 +1,7 @@
 import type { NextRequest } from 'next/server'
-import type { MiddlewareOptions } from '@/types'
+import type { MiddlewareOptions } from './types'
 import { NextResponse } from 'next/server'
-import { DEFAULT_CONFIG, getGoModule } from '@/core'
+import { DEFAULT_CONFIG, getGoModule } from './core'
 
 export function createGoModulesMiddleware(options: MiddlewareOptions) {
   const config = { ...DEFAULT_CONFIG, ...options.config }

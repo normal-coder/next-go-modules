@@ -1,7 +1,7 @@
 import type { NextRequest } from 'next/server'
-import type { GoModulesConfig } from '@/types'
+import type { GoModulesConfig } from './types'
 import { NextResponse } from 'next/server'
-import { DEFAULT_CONFIG, generateGoModuleHTML, getGoModule } from '@/core'
+import { DEFAULT_CONFIG, generateGoModuleHTML, getGoModule } from './core'
 
 export function createGoModulesApiRoute(config: GoModulesConfig) {
   const finalConfig = { ...DEFAULT_CONFIG, ...config }

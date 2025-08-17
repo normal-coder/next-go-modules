@@ -1,4 +1,4 @@
-import type { GoModule, GoModulesConfig } from '@/types'
+import type { GoModule, GoModulesConfig } from './types'
 
 // Create alias mapping
 function createAliasMap(modules: Record<string, GoModule>): Map<string, string> {
