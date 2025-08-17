@@ -1,7 +1,11 @@
 {
   "name": "next-go-modules",
   "version": "1.0.0",
+  "packageManager": "pnpm@10.14.0",
   "description": "Next.js middleware for Go module hosting with dynamic routing and alias support",
+  "author": "诺墨<normal@normalcoder.com>",
+  "license": "MIT",
+  "keywords": [],
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
@@ -9,17 +13,17 @@
   ],
   "scripts": {
     "build": "tsc",
-    "dev": "tsc --watch"
+    "dev": "tsc --watch",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
   },
-  "keywords": [],
-  "author": "诺墨<normal@normalcoder.com>",
-  "license": "MIT",
-  "packageManager": "pnpm@10.14.0",
-    "peerDependencies": {
+  "peerDependencies": {
     "next": ">=13.0.0"
   },
   "devDependencies": {
+    "@antfu/eslint-config": "^5.2.1",
     "@types/node": "^20.0.0",
+    "eslint": "^9.33.0",
     "typescript": "^5.0.0"
   }
 }
