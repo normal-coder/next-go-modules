@@ -35,13 +35,17 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "prepare": "husky",
-    "commit": "cz"
+    "commit": "cz",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "pnpm build && changeset publish"
   },
   "peerDependencies": {
     "next": ">=13.0.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^5.2.1",
+    "@changesets/cli": "^2.29.6",
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
     "@types/node": "^20.0.0",
