@@ -21,6 +21,6 @@ export default antfu(
     },
   },
   {
-    ignores: ['dist/'],
+    ignores: ['dist/', '*.md'],
   },
 )
