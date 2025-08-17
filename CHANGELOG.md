@@ -1,5 +1,11 @@
 # next-go-modules
 
+## 1.0.2
+
+### Patch Changes
+
+- 5fee5eb: Remove `@` reference to fix export issues
+
 ## 1.0.1
 
 ### Patch Changes
