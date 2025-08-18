@@ -15,8 +15,9 @@
 - ✅ 开箱即用，配置简单
 - ✅ 支持开发者个性化 Go Modules 地址，支持别名
 - ✅ 摆脱 Nginx 依赖，完美支持 Vercel 部署
-- ✅ 最低兼容 Next.js 13
+- ✅ 兼容 Next.js 13.0+ (App Router 和 Pages Router)
 - ✅ TypeScript 支持，可配置缓存，支持调试模式
+- ✅ 跨版本兼容（避免 Next.js 类型冲突）
 
 ## 安装
 
@@ -80,8 +81,10 @@ export const goModulesConfig: GoModulesConfig = {
 
 #### 2. 创建中间件
 
+**方式 A：使用辅助函数（推荐用于 Next.js 15）**
+
 ```typescript
-// middleware.ts (项目根目录)
+// src/middleware.ts (如果使用 src 目录) 或 middleware.ts (项目根目录)
 import { createGoModulesMiddleware } from 'next-go-modules'
 import { goModulesConfig } from './config/go-modules'
 
@@ -90,7 +93,9 @@ const goModulesMiddleware = createGoModulesMiddleware({
   debug: process.env.NODE_ENV === 'development',
 })
 
-export default goModulesMiddleware
+export default function middleware(request: any) {
+  return goModulesMiddleware(request)
+}
 
 export const config = {
   matcher: [

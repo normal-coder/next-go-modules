@@ -15,8 +15,9 @@ Go Modules proxy middleware designed for Next.js 13+, with perfect Vercel suppor
 - ✅ Out-of-the-box, simple configuration
 - ✅ Support for personalized Go Modules addresses with aliases
 - ✅ No Nginx dependency, perfect Vercel deployment support
-- ✅ Minimum compatibility with Next.js 13
+- ✅ Compatible with Next.js 13.0+ (App Router & Pages Router)
 - ✅ TypeScript support, configurable caching, debug mode
+- ✅ Cross-version compatibility (avoids Next.js type conflicts)
 
 ## Installation
 
@@ -79,8 +80,10 @@ export const goModulesConfig: GoModulesConfig = {
 
 #### 2. Create your middleware
 
+**Option A: Using the helper function (Recommended for Next.js 15)**
+
 ```typescript
-// middleware.ts (project root)
+// src/middleware.ts (if using src directory) or middleware.ts (project root)
 import { createGoModulesMiddleware } from 'next-go-modules'
 import { goModulesConfig } from './config/go-modules'
 
@@ -89,7 +92,9 @@ const goModulesMiddleware = createGoModulesMiddleware({
   debug: process.env.NODE_ENV === 'development',
 })
 
-export default goModulesMiddleware
+export default function middleware(request: any) {
+  return goModulesMiddleware(request)
+}
 
 export const config = {
   matcher: [
