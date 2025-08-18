@@ -1,9 +1,6 @@
 // API Routes
 export * from './api-route'
 
-// CLI
-export * from './cli'
-
 // Utilities
 export * from './compose'
 
@@ -18,3 +15,5 @@ export { createGoModulesMiddleware } from './middleware'
 
 // Core types and functions
 export * from './types'
+
+export * from './utils'
