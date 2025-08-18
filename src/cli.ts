@@ -32,7 +32,9 @@ const goModulesMiddleware = createGoModulesMiddleware({
   debug: process.env.NODE_ENV === 'development',
 })
 
-export default goModulesMiddleware
+export default function middleware(request: any) {
+  return goModulesMiddleware(request)
+}
 
 export const config = {
   matcher: [
@@ -46,7 +48,7 @@ import { createGoModulesMiddleware, composeMiddleware } from 'next-go-modules'
 import { goModulesConfig } from './config/go-modules'
 
 // Your existing middleware
-function yourExistingMiddleware(request) {
+function yourExistingMiddleware(request: any) {
   // Your existing logic
 }
 
@@ -63,7 +65,7 @@ export default composeMiddleware(
 )
 
 // Or manually:
-// export default function middleware(request) {
+// export default function middleware(request: any) {
 //   const goModulesResponse = goModulesMiddleware(request)
 //   if (goModulesResponse) return goModulesResponse
 //   return yourExistingMiddleware(request)
