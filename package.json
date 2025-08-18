@@ -1,6 +1,6 @@
 {
   "name": "next-go-modules",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "packageManager": "pnpm@10.14.0",
   "description": "Next.js middleware for Go module hosting with dynamic routing and alias support",
   "author": "诺墨 <normal@normalcoder.com> (https://normalcoder.com)",

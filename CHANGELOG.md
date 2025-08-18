@@ -1,5 +1,11 @@
 # next-go-modules
 
+## 1.0.3
+
+### Patch Changes
+
+- Fix Next.js cross-version compatibility and enhance CLI functionality
+
 ## 1.0.2
 
 ### Patch Changes
